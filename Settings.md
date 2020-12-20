@@ -1,0 +1,1 @@
+![Settings](https://raw.githubusercontent.com/atatonotata/UX_WIKI/main/IMAGES/027_settings.png)
