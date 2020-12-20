@@ -1,0 +1,1 @@
+![Startup Template](https://raw.githubusercontent.com/atatonotata/UX_WIKI/main/IMAGES/040_settings_startup_template.png)
