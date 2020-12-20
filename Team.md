@@ -1,0 +1,1 @@
+![Tags](https://raw.githubusercontent.com/atatonotata/UX_WIKI/main/IMAGES/038_settings_team.png)
