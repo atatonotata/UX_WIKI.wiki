@@ -1,0 +1,2 @@
+![Impact Goals](https://raw.githubusercontent.com/atatonotata/UX_WIKI/main/IMAGES/009_startup_page_impact_goals.png)
+![Impact Goals After](https://raw.githubusercontent.com/atatonotata/UX_WIKI/main/IMAGES/010_startup_page_impact_goals_after.png)
