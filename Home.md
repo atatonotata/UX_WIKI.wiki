@@ -1,2 +1,2 @@
-Start Page
+My Startups
 * New Startup
