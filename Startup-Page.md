@@ -5,7 +5,6 @@ This page needs to have a few more CRM functions, such as send email, book a mee
 The current sections are:
 
 **Company Info**
-
 This is facts about the company, and you can invite the startup to fill out this information for you. It should be a nice presentation of the company 
 
 **Subjective Score**
