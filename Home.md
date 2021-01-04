@@ -24,3 +24,5 @@
 * [Add Startup](https://github.com/atatonotata/UX_WIKI/wiki/Add-Startup)
 * [Add Evaluation Template](https://github.com/atatonotata/UX_WIKI/wiki/Add-Evaluation-Template)
 * [Example](https://github.com/atatonotata/UX_WIKI/wiki/Example)
+* [Invited](https://github.com/atatonotata/UX_WIKI/wiki/Invited)
+* [Guest](https://github.com/atatonotata/UX_WIKI/wiki/Guest)
