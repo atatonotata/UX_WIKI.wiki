@@ -2,5 +2,4 @@ This is an example of the charts. This is only pushed to dev server at the momen
 
 ![Graphs](https://raw.githubusercontent.com/atatonotata/UX_WIKI/main/IMAGES/graph_01.png)
 
-Video
-[Video](https://raw.githubusercontent.com/atatonotata/UX_WIKI/main/IMAGES/graph_02.mov)
+Check out a [video](https://raw.githubusercontent.com/atatonotata/UX_WIKI/main/IMAGES/graph_02.mov) here.
