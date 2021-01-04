@@ -2,14 +2,12 @@
 * [New Startup](https://github.com/atatonotata/UX_WIKI/wiki/New-Startup)
 * [Charts](https://github.com/atatonotata/UX_WIKI/wiki/Charts)
 
-
 [Startup Page](https://github.com/atatonotata/UX_WIKI/wiki/Startup-Page)
 * [Startup Page Facts](https://github.com/atatonotata/UX_WIKI/wiki/Startup-Page-Facts)
 * [Startup Page Impact](https://github.com/atatonotata/UX_WIKI/wiki/Startup-Page-Impact)
 * [Evaluate](https://github.com/atatonotata/UX_WIKI/wiki/Evaluate)
 * [External Resources](https://github.com/atatonotata/UX_WIKI/wiki/External-Resources)
 * [Share](https://github.com/atatonotata/UX_WIKI/wiki/Share)
-
 
 [Settings](https://github.com/atatonotata/UX_WIKI/wiki/Settings)
 * [Evaluation Template](https://github.com/atatonotata/UX_WIKI/wiki/Evaluation-Template)
@@ -26,3 +24,5 @@
 * [Add Startup](https://github.com/atatonotata/UX_WIKI/wiki/Add-Startup)
 * [Add Evaluation Template](https://github.com/atatonotata/UX_WIKI/wiki/Add-Evaluation-Template)
 * [Example](https://github.com/atatonotata/UX_WIKI/wiki/Example)
+* [Invited](https://github.com/atatonotata/UX_WIKI/wiki/Invited)
+* [Guest](https://github.com/atatonotata/UX_WIKI/wiki/Guest)
