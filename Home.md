@@ -1,6 +1,6 @@
 [My Startups](https://github.com/atatonotata/UX_WIKI/wiki/My-Startups)
 * [New Startup](https://github.com/atatonotata/UX_WIKI/wiki/New-Startup)
-
+* [Charts](https://github.com/atatonotata/UX_WIKI/wiki/Charts)
 
 [Startup Page](https://github.com/atatonotata/UX_WIKI/wiki/Startup-Page)
 * [Startup Page Facts](https://github.com/atatonotata/UX_WIKI/wiki/Startup-Page-Facts)
